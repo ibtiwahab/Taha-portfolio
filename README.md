@@ -56,7 +56,7 @@ A modern, dark-themed personal portfolio for **Taha Asghar**, Warehouse & Logist
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/taha-portfolio.git
+git clone https://github.com/ibtiwahab/Taha-portfolio.git
 cd taha-portfolio
 
 # Install dependencies
